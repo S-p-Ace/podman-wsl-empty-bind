@@ -1,0 +1,16 @@
+services:
+  test:
+    image: nginx:latest
+    ports:
+      - "8080:8080"
+    volumes:
+      - type: bind
+        source: ./data/folder
+        target: /data
+        # `file` will not be present if working in another WSL distro than podman machine,
+        # but will be present if working in Windows
+
+      ## swap comments and rebuild the service
+      ## see that `ghost-folder` is still created inside the container
+      - ./data/ghost-folder:/data
+      # - ./data:/data
