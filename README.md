@@ -15,3 +15,6 @@
 7. run again
     > the folder structure created at 4. has been replicated on the container under the `target` path.  
     > the `ignored` folder was not created at all.
+
+---
+podman desktop issue: [17675](https://github.com/podman-desktop/podman-desktop/issues/17675)
